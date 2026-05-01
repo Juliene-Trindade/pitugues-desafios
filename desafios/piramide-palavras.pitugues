@@ -1,0 +1,29 @@
+# Desafio
+
+# Desenvolver uma solução em que uma frase retorne em formato de pirâmide.
+
+# Frase:
+# "Venha aprender Pituguês na Python Brasil 2025!"
+
+# Deve retornar:
+# "Venha aprender"
+# "Venha aprender Pituguês"
+# "Venha aprender Pituguês na"
+# "Venha aprender Pituguês na Python"
+# "Venha aprender Pituguês na Python Brasil"
+# "Venha aprender Pituguês na Python Brasil 2025!"
+
+# Links úteis: 
+    # https://github.com/DesignLiquido/pitugues-docs/wiki/Estruturas-de-Dados-Elementares
+    # https://github.com/DesignLiquido/pitugues-docs/wiki/Fun%C3%A7%C3%B5es
+    # https://cumbuca.dev/2025/11/07/vem-com-a-gente-programar-em-portugues/
+
+frase = "Venha aprender Pituguês na Python Brasil 2025!"
+
+funcao criar_piramide(frase):
+    piramide = []
+    para cada palavra em frase.dividir(' '):
+        piramide.adicionar(palavra)
+        imprima(piramide.juntar(' '))
+
+criar_piramide(frase)
